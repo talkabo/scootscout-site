@@ -129,6 +129,12 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml;utf8,<svg xml
 <p>האתר משתמש בעוגיות הכרחיות. עוגיות סטטיסטיקה של Google Analytics יופעלו רק באישורכם. <a href="/cookies">מדיניות העוגיות</a></p>
 <div class="cookie-actions"><button type="button" class="cta small" data-consent="all">מאשרים הכול</button><button type="button" class="btn-ghost" data-consent="essential">רק הכרחיות</button></div>
 </div>
+<script>
+(function(){var ref=(new URLSearchParams(location.search).get('ref')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,40);
+document.querySelectorAll('a.store').forEach(function(a){var play=a.href.indexOf('play.google.com')>=0;
+if(ref){a.href+=play?'&referrer='+encodeURIComponent('utm_source='+ref):(a.href.indexOf('?')<0?'?':'&')+'ct='+ref}
+a.addEventListener('click',function(){if(window.__ga&&window.gtag)gtag('event','store_click',{store:play?'play':'appstore',ref:ref||'none'})})})})();
+</script>
 <button type="button" class="a11y-btn" id="a11y-btn" aria-label="סרגל נגישות" aria-expanded="false" aria-controls="a11y-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M4 9.5l8 1.5 8-1.5M12 11v5l-3.5 5.5M12 16l3.5 5.5"/></svg></button>
 <div class="a11y-panel" id="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
 <h2 id="a11y-title">נגישות <button type="button" id="a11y-close" aria-label="סגירה">×</button></h2>

@@ -96,14 +96,14 @@ main.landing{max-width:none;padding:0;margin:0}
 .hero{position:relative;overflow:hidden;background:#12161C;color:#EEF3EF;padding:0;isolation:isolate;min-height:min(88dvh,820px);display:flex;align-items:flex-end}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:14% 50%;z-index:-2}
 .hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#12161C 0%,rgba(18,22,28,.86) 38%,rgba(18,22,28,.45) 62%,rgba(18,22,28,0) 92%)}
-.hero .in{position:relative;width:100%;max-width:1200px;margin:0 auto;padding:200px 16px 40px}
+.hero .in{position:relative;width:100%;max-width:1200px;margin:0 auto;padding:150px 16px 40px}
 .hero .copy{max-width:600px}
 .hero .eyebrow{display:inline-block;color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.02em;margin:0 0 12px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .hero h1{font-size:clamp(38px,6vw,76px);line-height:1.04;font-weight:900;letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.45)}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero .sub{font-size:18px;line-height:1.55;color:#E6ECE8;max-width:520px;margin:0 0 28px;text-shadow:0 1px 12px rgba(0,0,0,.5)}
 .hero .pain{display:inline-flex;align-items:center;gap:10px;font-size:15px;line-height:1.4;color:#FFE1CC;background:rgba(18,22,28,.55);border:1px solid rgba(255,138,51,.45);border-radius:14px;padding:10px 14px;margin:0 0 24px;backdrop-filter:blur(6px)}.hero .pain svg{width:22px;height:22px;flex:none;color:var(--accent)}
-.hero .under{color:#B9C4BE;font-size:14px;margin:12px 0 0}
+.hero .under{color:#B9C4BE;font-size:14px;margin:12px 0 0}.hero .facts{color:#EEF3EF;font-size:13px;font-weight:500;margin:8px 0 0;animation:rise .7s both .8s}.hero .facts b{color:var(--accent)}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
 .hero .cta{font-size:17px;padding:16px 28px;border-radius:16px;box-shadow:0 12px 32px rgba(255,106,19,.35)}
 .hero .btn-link{color:#EEF3EF}.hero .btn-link:hover{color:var(--accent)}
@@ -239,6 +239,7 @@ main.early{max-width:1100px;padding:40px 16px 72px}
 <p class="sub">ניווט קולי בעברית בשבילי האופניים, ודיווחים מהרוכבים בזמן אמת על פקחים ומצלמות בדרך.</p>
 <div class="actions"><div class="stores"><a class="store" href="https://apps.apple.com/il/app/scootscout/id6819441580"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small dir="rtl">להורדה ב‑</small><b>App Store</b></span></a><a class="store" href="https://play.google.com/store/apps/details?id=com.scootscout.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFD109" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#00C3FF" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#00F076" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#FF3A44" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small dir="rtl">להורדה ב‑</small><b>Google Play</b></span></a></div><a class="btn-link" href="#how">איך זה עובד <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l6 6 6-6"/></svg></a></div>
 <p class="under">חינם · לאייפון ולאנדרואיד</p>
+<p class="facts"><b>50</b> מצלמות על המפה · דיווחי פקחים בזמן אמת · <bdi>כ-200 ק״מ</bdi> שבילים</p>
 </div>
 </div>
 </section>
@@ -344,6 +345,12 @@ if(bg&&!rm){var tick=false;addEventListener("scroll",function(){if(tick)return;t
 <p>האתר משתמש בעוגיות הכרחיות. עוגיות סטטיסטיקה של Google Analytics יופעלו רק באישורכם. <a href="/cookies">מדיניות העוגיות</a></p>
 <div class="cookie-actions"><button type="button" class="cta small" data-consent="all">מאשרים הכול</button><button type="button" class="btn-ghost" data-consent="essential">רק הכרחיות</button></div>
 </div>
+<script>
+(function(){var ref=(new URLSearchParams(location.search).get('ref')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,40);
+document.querySelectorAll('a.store').forEach(function(a){var play=a.href.indexOf('play.google.com')>=0;
+if(ref){a.href+=play?'&referrer='+encodeURIComponent('utm_source='+ref):(a.href.indexOf('?')<0?'?':'&')+'ct='+ref}
+a.addEventListener('click',function(){if(window.__ga&&window.gtag)gtag('event','store_click',{store:play?'play':'appstore',ref:ref||'none'})})})})();
+</script>
 <button type="button" class="a11y-btn" id="a11y-btn" aria-label="סרגל נגישות" aria-expanded="false" aria-controls="a11y-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M4 9.5l8 1.5 8-1.5M12 11v5l-3.5 5.5M12 16l3.5 5.5"/></svg></button>
 <div class="a11y-panel" id="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
 <h2 id="a11y-title">נגישות <button type="button" id="a11y-close" aria-label="סגירה">×</button></h2>
